@@ -1,11 +1,7 @@
-import Student from "./Student";
+import TodoList from "./TodoList";
 
 function App() {
-  
-
-  return (
-<Student/>
-  )
+  return <TodoList />;
 }
 
-export default App
+export default App;
